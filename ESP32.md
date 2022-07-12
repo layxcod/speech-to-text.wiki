@@ -13,128 +13,236 @@
 
 7-Write the code :
 
-void setup()
+`void setup()`
 
-{
+`{`
 
-  pinMode(,OUTPUT); // 20 pin
+  `pinMode(,OUTPUT); // 20 pin`
 
-  pinMode(,OUTPUT);
+  `pinMode(,OUTPUT);`
 
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
-  pinMode(,OUTPUT);
+  `pinMode(,OUTPUT);`
 
-//على حسب الارقام في esp الذي سوف نعمل عليه يتم ادخال القيم
-}
+  `pinMode(,OUTPUT);`
 
-void loop() {
-// high
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
-  digitalWrite (,HIGH);
-  delay(100);
+  `pinMode(,OUTPUT);`
 
-// low
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
-  digitalWrite (,LOW);
-  delay(100);
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+  `pinMode(,OUTPUT);`
+
+
+`//على حسب الارقام في esp الذي سوف نعمل عليه يتم ادخال القيم`
+`}`
+
+`void loop() `
+
+`{`
+
+`// high`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+  `digitalWrite (,HIGH);`
+
+  `delay(100);`
+
+`// low`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
+
+  `digitalWrite (,LOW);`
+
+  `delay(100);`
  
-}
+`}`
 
 Then wait to Uploading the code.
